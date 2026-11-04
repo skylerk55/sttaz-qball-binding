@@ -1,0 +1,6 @@
+FRESH START (no checkpoint)
+T3Dopt G=0.0 d=8.0 dx=0.3 L=15.0 n=101 w_phys=0.8501 alpha_min=1.0000 build=1s
+  half-space self-check t=0: Q_L+Q_R=0.0000 vs charge_energy Q=0.0000; E halves sum=655.6352 vs E=655.6352
+  t=0.0 Q=0.00 E=655.635 max|phi|=1.1203 Q_L=347.60 Q_R=-347.60 E_m=600.042 Q_Lm=326.83 Q_Rm=-326.82 peakL z=-2.40 amp=1.1203 peakR z=2.40 amp=1.1203 sep=4.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=0.000e+00 M_L2=0.000e+00 H/maxrho=0.000e+00 M/maxrho=0.000e+00 GamC=0.000e+00 elapsed=4s
+T3D BUILD-ONLY t=0: Q=0.0000 E=655.6352 Q_L=347.5993 Q_R=-347.5993 max|phi|=1.1203 H_L2=0.000e+00 H/maxrho=0.000e+00
+DONE

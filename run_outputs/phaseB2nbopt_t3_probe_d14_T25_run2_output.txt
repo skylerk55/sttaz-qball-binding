@@ -1,0 +1,14 @@
+FRESH START (no checkpoint)
+T3Dopt G=0.0 d=14.0 dx=0.3 L=15.0 n=101 w_phys=0.8501 alpha_min=1.0000 build=3s
+  half-space self-check t=0: Q_L+Q_R=0.0000 vs charge_energy Q=0.0000; E halves sum=673.0044 vs E=673.0044
+  t=0.0 Q=0.00 E=673.004 max|phi|=1.0641 Q_L=363.90 Q_R=-363.90 peakL z=-6.90 amp=1.0641 peakR z=6.90 amp=1.0641 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=0.000e+00 M_L2=0.000e+00 H/maxrho=0.000e+00 M/maxrho=0.000e+00 GamC=0.000e+00 elapsed=8s
+  t=2.5 Q=0.00 E=671.392 max|phi|=1.0632 Q_L=361.74 Q_R=-361.74 peakL z=-6.90 amp=1.0632 peakR z=6.90 amp=1.0632 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.053e-21 M_L2=2.214e-18 H/maxrho=1.479e-21 M/maxrho=1.595e-18 GamC=1.489e-20 elapsed=333s
+checkpoint step 50/333 saved
+  t=5.0 Q=0.00 E=665.954 max|phi|=1.0657 Q_L=357.94 Q_R=-357.94 peakL z=-6.90 amp=1.0657 peakR z=6.90 amp=1.0657 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.992e-21 M_L2=2.215e-18 H/maxrho=1.419e-21 M/maxrho=1.578e-18 GamC=1.491e-20 elapsed=654s
+  t=7.4 Q=0.00 E=664.679 max|phi|=1.0683 Q_L=358.64 Q_R=-358.64 peakL z=-7.20 amp=1.0683 peakR z=7.20 amp=1.0683 sep=14.40 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.999e-21 M_L2=2.215e-18 H/maxrho=1.397e-21 M/maxrho=1.548e-18 GamC=1.492e-20 elapsed=969s
+checkpoint step 100/333 saved
+  t=9.9 Q=0.00 E=664.838 max|phi|=1.0659 Q_L=357.61 Q_R=-357.61 peakL z=-6.90 amp=1.0659 peakR z=6.90 amp=1.0659 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.002e-21 M_L2=2.215e-18 H/maxrho=1.409e-21 M/maxrho=1.559e-18 GamC=1.492e-20 elapsed=1287s
+checkpoint step 150/333 saved
+  t=12.4 Q=0.00 E=659.597 max|phi|=1.0669 Q_L=353.99 Q_R=-353.99 peakL z=-6.90 amp=1.0669 peakR z=6.90 amp=1.0669 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.001e-21 M_L2=2.215e-18 H/maxrho=1.414e-21 M/maxrho=1.566e-18 GamC=1.492e-20 elapsed=1608s
+  t=14.8 Q=0.00 E=658.416 max|phi|=1.0607 Q_L=354.72 Q_R=-354.72 peakL z=-6.60 amp=1.0607 peakR z=6.60 amp=1.0607 sep=13.20 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.001e-21 M_L2=2.215e-18 H/maxrho=1.457e-21 M/maxrho=1.614e-18 GamC=1.492e-20 elapsed=1922s
+checkpoint step 200/333 saved

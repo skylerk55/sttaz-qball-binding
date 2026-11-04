@@ -1,0 +1,14 @@
+FRESH START (no checkpoint)
+T3Dopt G=0.0 d=14.0 dx=0.3 L=15.0 n=101 w_phys=0.8501 alpha_min=1.0000 build=2s
+  half-space self-check t=0: Q_L+Q_R=0.0000 vs charge_energy Q=0.0000; E halves sum=673.0044 vs E=673.0044
+  t=0.0 Q=0.00 E=673.004 max|phi|=1.0641 Q_L=363.90 Q_R=-363.90 E_m=640.233 Q_Lm=351.47 Q_Rm=-351.47 peakL z=-6.90 amp=1.0641 peakR z=6.90 amp=1.0641 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=0.000e+00 M_L2=0.000e+00 H/maxrho=0.000e+00 M/maxrho=0.000e+00 GamC=0.000e+00 elapsed=6s
+  t=2.5 Q=0.00 E=671.392 max|phi|=1.0632 Q_L=361.74 Q_R=-361.74 E_m=639.672 Q_Lm=350.14 Q_Rm=-350.13 peakL z=-6.90 amp=1.0632 peakR z=6.90 amp=1.0632 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.053e-21 M_L2=2.214e-18 H/maxrho=1.479e-21 M/maxrho=1.595e-18 GamC=1.489e-20 elapsed=335s
+checkpoint step 50/133 saved
+  t=5.0 Q=0.00 E=665.954 max|phi|=1.0657 Q_L=357.94 Q_R=-357.94 E_m=637.760 Q_Lm=348.37 Q_Rm=-348.37 peakL z=-6.90 amp=1.0657 peakR z=6.90 amp=1.0657 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.992e-21 M_L2=2.215e-18 H/maxrho=1.419e-21 M/maxrho=1.578e-18 GamC=1.491e-20 elapsed=653s
+  t=7.4 Q=0.00 E=664.679 max|phi|=1.0683 Q_L=358.64 Q_R=-358.64 E_m=635.984 Q_Lm=348.22 Q_Rm=-348.22 peakL z=-7.20 amp=1.0683 peakR z=7.20 amp=1.0683 sep=14.40 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.999e-21 M_L2=2.215e-18 H/maxrho=1.397e-21 M/maxrho=1.548e-18 GamC=1.492e-20 elapsed=971s
+checkpoint step 100/133 saved
+  t=9.9 Q=0.00 E=664.838 max|phi|=1.0659 Q_L=357.61 Q_R=-357.61 E_m=635.436 Q_Lm=346.89 Q_Rm=-346.89 peakL z=-6.90 amp=1.0659 peakR z=6.90 amp=1.0659 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.002e-21 M_L2=2.215e-18 H/maxrho=1.409e-21 M/maxrho=1.559e-18 GamC=1.492e-20 elapsed=1283s
+  t=10.0 Q=0.00 E=664.740 max|phi|=1.0654 Q_L=357.54 Q_R=-357.54 E_m=635.347 Q_Lm=346.85 Q_Rm=-346.85 peakL z=-6.90 amp=1.0654 peakR z=6.90 amp=1.0654 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.002e-21 M_L2=2.215e-18 H/maxrho=1.412e-21 M/maxrho=1.563e-18 GamC=1.492e-20 elapsed=1297s
+T3D FINAL t=10.0 Q=0.00 E=664.740 (dE=-1.228%) E_m=635.347 (dE_m=-0.763%) |Qm_L|+|Qm_R|=693.69 (dQmag_m=-1.315%) |Q_L|+|Q_R|=715.08 (t=0 727.79, dQmag=-1.747%) max|phi|=1.0654 peakL z=-6.90 amp=1.0654 peakR z=6.90 amp=1.0654 sep=13.80
+T3D: measurement run — NO driver verdict (confirmation judged in the results/status files)
+DONE

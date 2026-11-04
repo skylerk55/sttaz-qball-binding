@@ -1,0 +1,79 @@
+FRESH START (no checkpoint)
+T3Dopt G=0.0 d=14.0 dx=0.3 L=15.0 n=101 w_phys=0.8501 alpha_min=1.0000 build=2s
+  half-space self-check t=0: Q_L+Q_R=0.0000 vs charge_energy Q=0.0000; E halves sum=673.0044 vs E=673.0044
+  t=0.0 Q=0.00 E=673.004 max|phi|=1.0641 Q_L=363.90 Q_R=-363.90 E_m=640.233 Q_Lm=351.47 Q_Rm=-351.47 peakL z=-6.90 amp=1.0641 peakR z=6.90 amp=1.0641 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=0.000e+00 M_L2=0.000e+00 H/maxrho=0.000e+00 M/maxrho=0.000e+00 GamC=0.000e+00 elapsed=6s
+  t=2.5 Q=0.00 E=671.392 max|phi|=1.0632 Q_L=361.74 Q_R=-361.74 E_m=639.672 Q_Lm=350.14 Q_Rm=-350.13 peakL z=-6.90 amp=1.0632 peakR z=6.90 amp=1.0632 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.053e-21 M_L2=2.214e-18 H/maxrho=1.479e-21 M/maxrho=1.595e-18 GamC=1.489e-20 elapsed=339s
+checkpoint step 50/1333 saved
+  t=5.0 Q=0.00 E=665.954 max|phi|=1.0657 Q_L=357.94 Q_R=-357.94 E_m=637.760 Q_Lm=348.37 Q_Rm=-348.37 peakL z=-6.90 amp=1.0657 peakR z=6.90 amp=1.0657 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.992e-21 M_L2=2.215e-18 H/maxrho=1.419e-21 M/maxrho=1.578e-18 GamC=1.491e-20 elapsed=641s
+  t=7.4 Q=0.00 E=664.679 max|phi|=1.0683 Q_L=358.64 Q_R=-358.64 E_m=635.984 Q_Lm=348.22 Q_Rm=-348.22 peakL z=-7.20 amp=1.0683 peakR z=7.20 amp=1.0683 sep=14.40 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.999e-21 M_L2=2.215e-18 H/maxrho=1.397e-21 M/maxrho=1.548e-18 GamC=1.492e-20 elapsed=940s
+checkpoint step 100/1333 saved
+  t=9.9 Q=0.00 E=664.838 max|phi|=1.0659 Q_L=357.61 Q_R=-357.61 E_m=635.436 Q_Lm=346.89 Q_Rm=-346.89 peakL z=-6.90 amp=1.0659 peakR z=6.90 amp=1.0659 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.002e-21 M_L2=2.215e-18 H/maxrho=1.409e-21 M/maxrho=1.559e-18 GamC=1.492e-20 elapsed=1241s
+checkpoint step 150/1333 saved
+  t=12.4 Q=0.00 E=659.597 max|phi|=1.0669 Q_L=353.99 Q_R=-353.99 E_m=631.941 Q_Lm=344.76 Q_Rm=-344.76 peakL z=-6.90 amp=1.0669 peakR z=6.90 amp=1.0669 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.001e-21 M_L2=2.215e-18 H/maxrho=1.414e-21 M/maxrho=1.566e-18 GamC=1.492e-20 elapsed=1543s
+  t=14.8 Q=0.00 E=658.416 max|phi|=1.0607 Q_L=354.72 Q_R=-354.72 E_m=629.774 Q_Lm=344.41 Q_Rm=-344.41 peakL z=-6.60 amp=1.0607 peakR z=6.60 amp=1.0607 sep=13.20 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.001e-21 M_L2=2.215e-18 H/maxrho=1.457e-21 M/maxrho=1.614e-18 GamC=1.492e-20 elapsed=1860s
+checkpoint step 200/1333 saved
+  t=17.3 Q=0.00 E=658.441 max|phi|=1.0614 Q_L=353.63 Q_R=-353.63 E_m=626.717 Q_Lm=341.86 Q_Rm=-341.86 peakL z=-6.90 amp=1.0614 peakR z=6.90 amp=1.0614 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.000e-21 M_L2=2.215e-18 H/maxrho=1.420e-21 M/maxrho=1.573e-18 GamC=1.492e-20 elapsed=2196s
+checkpoint step 250/1333 saved
+  t=19.8 Q=0.00 E=653.585 max|phi|=1.0699 Q_L=350.27 Q_R=-350.27 E_m=623.588 Q_Lm=340.10 Q_Rm=-340.10 peakL z=-6.60 amp=1.0699 peakR z=6.60 amp=1.0699 sep=13.20 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.001e-21 M_L2=2.215e-18 H/maxrho=1.396e-21 M/maxrho=1.545e-18 GamC=1.492e-20 elapsed=2501s
+  t=22.3 Q=0.00 E=652.940 max|phi|=1.0635 Q_L=351.06 Q_R=-351.06 E_m=622.615 Q_Lm=339.99 Q_Rm=-339.98 peakL z=-6.30 amp=1.0635 peakR z=6.30 amp=1.0635 sep=12.60 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=2.001e-21 M_L2=2.215e-18 H/maxrho=1.448e-21 M/maxrho=1.603e-18 GamC=1.492e-20 elapsed=2808s
+checkpoint step 300/1333 saved
+  t=24.8 Q=0.00 E=652.929 max|phi|=1.0621 Q_L=349.39 Q_R=-349.39 E_m=620.859 Q_Lm=337.65 Q_Rm=-337.65 peakL z=-6.90 amp=1.0621 peakR z=6.90 amp=1.0621 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.999e-21 M_L2=2.215e-18 H/maxrho=1.415e-21 M/maxrho=1.568e-18 GamC=1.492e-20 elapsed=3120s
+checkpoint step 350/1333 saved
+  t=27.2 Q=0.00 E=648.721 max|phi|=1.0735 Q_L=346.36 Q_R=-346.36 E_m=619.727 Q_Lm=337.00 Q_Rm=-337.00 peakL z=-6.30 amp=1.0735 peakR z=6.30 amp=1.0735 sep=12.60 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.999e-21 M_L2=2.215e-18 H/maxrho=1.380e-21 M/maxrho=1.529e-18 GamC=1.492e-20 elapsed=3433s
+  t=29.7 Q=0.00 E=648.540 max|phi|=1.0602 Q_L=347.52 Q_R=-347.52 E_m=617.043 Q_Lm=336.25 Q_Rm=-336.25 peakL z=-5.70 amp=1.0602 peakR z=5.70 amp=1.0602 sep=11.40 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.997e-21 M_L2=2.215e-18 H/maxrho=1.448e-21 M/maxrho=1.606e-18 GamC=1.492e-20 elapsed=3738s
+checkpoint step 400/1333 saved
+  t=32.2 Q=0.00 E=648.467 max|phi|=1.0580 Q_L=345.67 Q_R=-345.67 E_m=617.720 Q_Lm=334.74 Q_Rm=-334.74 peakL z=-6.60 amp=1.0580 peakR z=6.60 amp=1.0580 sep=13.20 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.997e-21 M_L2=2.215e-18 H/maxrho=1.404e-21 M/maxrho=1.557e-18 GamC=1.492e-20 elapsed=4027s
+checkpoint step 450/1333 saved
+  t=34.6 Q=0.00 E=645.029 max|phi|=1.0790 Q_L=342.87 Q_R=-342.87 E_m=615.829 Q_Lm=333.61 Q_Rm=-333.60 peakL z=-6.30 amp=1.0790 peakR z=6.30 amp=1.0790 sep=12.60 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.997e-21 M_L2=2.215e-18 H/maxrho=1.343e-21 M/maxrho=1.490e-18 GamC=1.492e-20 elapsed=4314s
+  t=37.1 Q=0.00 E=645.209 max|phi|=1.0632 Q_L=344.06 Q_R=-344.06 E_m=609.760 Q_Lm=330.95 Q_Rm=-330.95 peakL z=-5.10 amp=1.0632 peakR z=5.10 amp=1.0632 sep=10.20 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.997e-21 M_L2=2.215e-18 H/maxrho=1.438e-21 M/maxrho=1.595e-18 GamC=1.492e-20 elapsed=4605s
+checkpoint step 500/1333 saved
+  t=39.6 Q=-0.00 E=645.159 max|phi|=1.0514 Q_L=341.63 Q_R=-341.63 E_m=614.456 Q_Lm=330.68 Q_Rm=-330.68 peakL z=-6.30 amp=1.0514 peakR z=6.30 amp=1.0514 sep=12.60 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.997e-21 M_L2=2.215e-18 H/maxrho=1.416e-21 M/maxrho=1.571e-18 GamC=1.492e-20 elapsed=4894s
+checkpoint step 550/1333 saved
+  t=42.1 Q=-0.00 E=642.321 max|phi|=1.0842 Q_L=338.57 Q_R=-338.57 E_m=612.283 Q_Lm=329.10 Q_Rm=-329.10 peakL z=-6.00 amp=1.0842 peakR z=6.00 amp=1.0842 sep=12.00 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.298e-21 M/maxrho=1.440e-18 GamC=1.492e-20 elapsed=5183s
+  t=44.5 Q=-0.00 E=642.735 max|phi|=1.0705 Q_L=339.67 Q_R=-339.67 E_m=601.326 Q_Lm=324.26 Q_Rm=-324.26 peakL z=-4.50 amp=1.0705 peakR z=4.50 amp=1.0705 sep=9.00 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.430e-21 M/maxrho=1.586e-18 GamC=1.492e-20 elapsed=5482s
+checkpoint step 600/1333 saved
+  t=47.0 Q=-0.00 E=642.622 max|phi|=1.0438 Q_L=335.84 Q_R=-335.84 E_m=611.829 Q_Lm=325.00 Q_Rm=-325.00 peakL z=-6.00 amp=1.0438 peakR z=6.00 amp=1.0438 sep=12.00 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.431e-21 M/maxrho=1.587e-18 GamC=1.492e-20 elapsed=5788s
+checkpoint step 650/1333 saved
+  t=49.5 Q=-0.00 E=640.360 max|phi|=1.0953 Q_L=331.41 Q_R=-331.41 E_m=609.542 Q_Lm=322.21 Q_Rm=-322.20 peakL z=-5.70 amp=1.0953 peakR z=5.70 amp=1.0953 sep=11.40 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.236e-21 M/maxrho=1.372e-18 GamC=1.492e-20 elapsed=6096s
+  t=52.0 Q=-0.00 E=640.859 max|phi|=1.0824 Q_L=331.55 Q_R=-331.55 E_m=593.087 Q_Lm=314.16 Q_Rm=-314.16 peakL z=-3.90 amp=1.0824 peakR z=3.90 amp=1.0824 sep=7.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.997e-21 M_L2=2.215e-18 H/maxrho=1.406e-21 M/maxrho=1.560e-18 GamC=1.492e-20 elapsed=6396s
+checkpoint step 700/1333 saved
+  t=54.4 Q=-0.00 E=640.619 max|phi|=1.0325 Q_L=323.38 Q_R=-323.38 E_m=611.252 Q_Lm=313.55 Q_Rm=-313.55 peakL z=-5.70 amp=1.0325 peakR z=5.70 amp=1.0325 sep=11.40 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.467e-21 M/maxrho=1.628e-18 GamC=1.492e-20 elapsed=6698s
+checkpoint step 750/1333 saved
+  t=56.9 Q=-0.00 E=638.735 max|phi|=1.1123 Q_L=313.53 Q_R=-313.53 E_m=607.509 Q_Lm=305.27 Q_Rm=-305.27 peakL z=-5.40 amp=1.1123 peakR z=5.40 amp=1.1123 sep=10.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.166e-21 M/maxrho=1.294e-18 GamC=1.492e-20 elapsed=7004s
+  t=59.4 Q=-0.00 E=639.222 max|phi|=1.0901 Q_L=309.02 Q_R=-309.02 E_m=576.196 Q_Lm=285.86 Q_Rm=-285.86 peakL z=-3.00 amp=1.0901 peakR z=3.00 amp=1.0901 sep=6.00 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.419e-21 M/maxrho=1.575e-18 GamC=1.492e-20 elapsed=7290s
+checkpoint step 800/1333 saved
+RESUMED from checkpoint step 800 (t=60.00)
+T3Dopt G=0.0 d=14.0 dx=0.3 L=15.0 n=101 w_phys=0.8501 alpha_min=1.0000 build=11s
+checkpoint state loaded: S shape (28, 101, 101, 101), resuming at step 800
+  half-space self-check t=0: Q_L+Q_R=0.0000 vs charge_energy Q=0.0000; E halves sum=673.0044 vs E=673.0044
+  t=0.0 Q=0.00 E=673.004 max|phi|=1.0641 Q_L=363.90 Q_R=-363.90 E_m=640.233 Q_Lm=351.47 Q_Rm=-351.47 peakL z=-6.90 amp=1.0641 peakR z=6.90 amp=1.0641 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=0.000e+00 M_L2=0.000e+00 H/maxrho=0.000e+00 M/maxrho=0.000e+00 GamC=0.000e+00 elapsed=28s
+  t=61.9 Q=-0.00 E=638.776 max|phi|=0.9919 Q_L=287.36 Q_R=-287.36 E_m=610.736 Q_Lm=278.73 Q_Rm=-278.72 peakL z=-5.40 amp=0.9919 peakR z=5.40 amp=0.9919 sep=10.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.523e-21 M/maxrho=1.690e-18 GamC=1.492e-20 elapsed=272s
+checkpoint step 850/1333 saved
+  t=64.3 Q=-0.00 E=637.285 max|phi|=1.1386 Q_L=263.88 Q_R=-263.88 E_m=601.524 Q_Lm=256.93 Q_Rm=-256.93 peakL z=-5.10 amp=1.1386 peakR z=5.10 amp=1.1386 sep=10.20 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.147e-21 M/maxrho=1.272e-18 GamC=1.492e-20 elapsed=584s
+  t=66.8 Q=-0.00 E=637.591 max|phi|=1.0511 Q_L=250.54 Q_R=-250.54 E_m=426.651 Q_Lm=159.61 Q_Rm=-159.57 peakL z=-0.30 amp=1.0495 peakR z=0.30 amp=1.0495 sep=0.60 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.587e-21 M/maxrho=1.761e-18 GamC=1.492e-20 elapsed=893s
+checkpoint step 900/1333 saved
+  t=69.3 Q=-0.00 E=636.982 max|phi|=0.8224 Q_L=212.97 Q_R=-212.97 E_m=600.554 Q_Lm=206.95 Q_Rm=-206.95 peakL z=-5.10 amp=0.8224 peakR z=5.10 amp=0.8224 sep=10.20 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.811e-21 M/maxrho=2.009e-18 GamC=1.492e-20 elapsed=1204s
+checkpoint step 950/1333 saved
+  t=71.8 Q=-0.00 E=635.530 max|phi|=1.0950 Q_L=172.67 Q_R=-172.67 E_m=573.943 Q_Lm=168.98 Q_Rm=-168.98 peakL z=-5.10 amp=1.0950 peakR z=5.10 amp=1.0950 sep=10.20 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.334e-21 M/maxrho=1.480e-18 GamC=1.492e-20 elapsed=1509s
+  t=74.2 Q=-0.00 E=635.563 max|phi|=1.0438 Q_L=150.20 Q_R=-150.20 E_m=453.278 Q_Lm=102.42 Q_Rm=-102.39 peakL z=-0.30 amp=1.0426 peakR z=0.30 amp=1.0426 sep=0.60 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.995e-21 M_L2=2.215e-18 H/maxrho=1.737e-21 M/maxrho=1.929e-18 GamC=1.492e-20 elapsed=1819s
+checkpoint step 1000/1333 saved
+  t=76.7 Q=-0.00 E=634.483 max|phi|=0.3089 Q_L=97.84 Q_R=-97.84 E_m=594.798 Q_Lm=94.04 Q_Rm=-94.04 peakL z=-3.60 amp=0.3089 peakR z=3.60 amp=0.3089 sep=7.20 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=2.048e-21 M/maxrho=2.273e-18 GamC=1.492e-20 elapsed=2135s
+checkpoint step 1050/1333 saved
+  t=79.2 Q=-0.00 E=632.962 max|phi|=0.9712 Q_L=38.14 Q_R=-38.14 E_m=567.719 Q_Lm=36.16 Q_Rm=-36.16 peakL z=-3.90 amp=0.9712 peakR z=3.90 amp=0.9712 sep=7.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=2.033e-21 M/maxrho=2.255e-18 GamC=1.492e-20 elapsed=2439s
+  t=81.7 Q=-0.00 E=632.655 max|phi|=0.9891 Q_L=6.35 Q_R=-6.35 E_m=511.307 Q_Lm=3.27 Q_Rm=-3.27 peakL z=-5.40 amp=0.9891 peakR z=5.40 amp=0.9891 sep=10.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=2.246e-21 M/maxrho=2.493e-18 GamC=1.492e-20 elapsed=2737s
+checkpoint step 1100/1333 saved
+  t=84.1 Q=-0.00 E=631.211 max|phi|=0.2581 Q_L=-55.02 Q_R=55.02 E_m=463.858 Q_Lm=-55.08 Q_Rm=55.08 peakL z=-6.30 amp=0.2581 peakR z=6.30 amp=0.2581 sep=12.60 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=2.048e-21 M/maxrho=2.273e-18 GamC=1.492e-20 elapsed=3014s
+checkpoint step 1150/1333 saved
+  t=86.6 Q=-0.00 E=630.128 max|phi|=0.9680 Q_L=-120.01 Q_R=120.01 E_m=559.270 Q_Lm=-110.59 Q_Rm=110.58 peakL z=-2.70 amp=0.9680 peakR z=2.70 amp=0.9680 sep=5.40 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.831e-21 M/maxrho=2.032e-18 GamC=1.492e-20 elapsed=3290s
+  t=89.1 Q=-0.00 E=629.744 max|phi|=1.0707 Q_L=-148.33 Q_R=148.33 E_m=537.567 Q_Lm=-144.84 Q_Rm=144.84 peakL z=-5.40 amp=1.0707 peakR z=5.40 amp=1.0707 sep=10.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.903e-21 M/maxrho=2.112e-18 GamC=1.492e-20 elapsed=3568s
+checkpoint step 1200/1333 saved
+  t=91.6 Q=-0.00 E=628.565 max|phi|=0.6411 Q_L=-188.68 Q_R=188.68 E_m=583.198 Q_Lm=-183.27 Q_Rm=183.27 peakL z=-5.10 amp=0.6411 peakR z=5.10 amp=0.6411 sep=10.20 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.947e-21 M/maxrho=2.161e-18 GamC=1.492e-20 elapsed=3848s
+checkpoint step 1250/1333 saved
+  t=94.0 Q=-0.00 E=627.909 max|phi|=1.0540 Q_L=-228.47 Q_R=228.47 E_m=575.960 Q_Lm=-214.59 Q_Rm=214.59 peakL z=-3.00 amp=1.0540 peakR z=3.00 amp=1.0540 sep=6.00 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.275e-21 M/maxrho=1.415e-18 GamC=1.492e-20 elapsed=4123s
+  t=96.5 Q=-0.00 E=627.169 max|phi|=1.0829 Q_L=-243.14 Q_R=243.14 E_m=578.734 Q_Lm=-237.24 Q_Rm=237.24 peakL z=-5.40 amp=1.0829 peakR z=5.40 amp=1.0829 sep=10.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.413e-21 M/maxrho=1.569e-18 GamC=1.492e-20 elapsed=4405s
+checkpoint step 1300/1333 saved
+  t=99.0 Q=-0.00 E=626.537 max|phi|=0.9564 Q_L=-264.22 Q_R=264.22 E_m=599.447 Q_Lm=-258.84 Q_Rm=258.84 peakL z=-5.40 amp=0.9564 peakR z=5.40 amp=0.9564 sep=10.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.620e-21 M/maxrho=1.798e-18 GamC=1.492e-20 elapsed=4679s
+  t=100.0 Q=-0.00 E=626.177 max|phi|=1.0252 Q_L=-269.30 Q_R=269.30 E_m=592.166 Q_Lm=-264.33 Q_Rm=264.33 peakL z=-5.40 amp=1.0252 peakR z=5.40 amp=1.0252 sep=10.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=1.996e-21 M_L2=2.215e-18 H/maxrho=1.507e-21 M/maxrho=1.673e-18 GamC=1.492e-20 elapsed=4788s
+T3D FINAL t=100.0 Q=-0.00 E=626.177 (dE=-6.958%) E_m=592.166 (dE_m=-7.508%) |Qm_L|+|Qm_R|=528.66 (dQmag_m=-24.793%) |Q_L|+|Q_R|=538.61 (t=0 727.79, dQmag=-25.994%) max|phi|=1.0252 peakL z=-5.40 amp=1.0252 peakR z=5.40 amp=1.0252 sep=10.80
+T3D: measurement run — NO driver verdict (confirmation judged in the results/status files)
+DONE

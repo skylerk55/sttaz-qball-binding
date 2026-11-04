@@ -1,0 +1,12 @@
+FRESH START (no checkpoint)
+profile w=0.85: f(0)=1.0633
+profile w=0.9: f(0)=1.0118
+TBopt case=anti G=0.0 v=0.2 dx=0.3 L=16.5 n=111 w_phys=0.8501 alpha_min=1.0000 build=13s
+  half-space self-check t=0: Q_L+Q_R=0.0000 vs charge_energy Q=0.0000; E halves sum=689.4176 vs E=689.4176
+  t=0.0 Q=0.00 E=689.418 max|phi|=1.0626 Q_L=365.06 Q_R=-365.06 E_m=657.485 Q_Lm=352.98 Q_Rm=-352.98 peakL z=-6.90 amp=1.0626 peakR z=6.90 amp=1.0626 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=0.000e+00 M_L2=0.000e+00 H/maxrho=0.000e+00 M/maxrho=0.000e+00 GamC=0.000e+00 elapsed=37s
+FRESH START (no checkpoint)
+profile w=0.85: f(0)=1.0633
+profile w=0.9: f(0)=1.0118
+TBopt case=anti G=0.0 v=0.2 dx=0.3 L=16.5 n=111 w_phys=0.8501 alpha_min=1.0000 build=3s
+  half-space self-check t=0: Q_L+Q_R=0.0000 vs charge_energy Q=0.0000; E halves sum=689.4176 vs E=689.4176
+  t=0.0 Q=0.00 E=689.418 max|phi|=1.0626 Q_L=365.06 Q_R=-365.06 E_m=657.485 Q_Lm=352.98 Q_Rm=-352.98 peakL z=-6.90 amp=1.0626 peakR z=6.90 amp=1.0626 sep=13.80 cen_z=-0.000 alpha0=1.0000 min(1-2m/r)~1.0000 H_L2=0.000e+00 M_L2=0.000e+00 H/maxrho=0.000e+00 M/maxrho=0.000e+00 GamC=0.000e+00 elapsed=8s
