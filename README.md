@@ -97,6 +97,34 @@ R1/R2 masked-integral probes, runs #3/#5/#8/#9/#10, T-B, T-C Arm 2,
 and the settled set's t = 0 builds). Checkpoint binaries (`.npz`)
 are **not** included.
 
+### `mercury/`
+
+Code and records for the companion Mercury note (joint four-planet
+perihelion fit of the coupling β):
+
+- `mercury.py` — inertial-coupling integrator imported by the runner
+  (never modified)
+- `m2s_runner.py` — the M-2S driver; implements the successor design
+- `DESIGN-m2s-mercury-precision-beta-successor.md` — registered design
+- `RESULTS-m2s-2026-11-01.md` — verdict record: JOINT β ESTABLISHED,
+  β̂ = 2.9997829368146105 ± 0.0069
+- `m2s_2026-11-01.log` — the run log the verdict quotes
+
+### `scattering/`
+
+Code and records for the companion scattering paper (partial-wave
+phase shifts off the ω = 0.85 lump):
+
+- `strand3_solver.py` — the phase-shift solver
+- `bound_scan.py` — direct bound-mode search (no internal bound modes)
+- `analysis.py` / `analysis_output.json` — phase-shift analysis;
+  Levinson counts (1, 1, 0), symmetry modes only, Ramsauer–Townsend
+  transparency at k = 2.3975
+- `profile_fd.csv` — lump profile input; `strand3_stage2.csv` —
+  stage-2 phase shifts
+- `strand3_results.md` — stage results
+- `strand3-verdict-mapping-2026-10-28.md` — the judged verdict record
+
 ## Run inventory (paper Appendix A)
 
 | run | cell | code | verdict / status |

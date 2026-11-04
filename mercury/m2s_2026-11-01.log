@@ -1,0 +1,81 @@
+M-2S: production dt = T_orb/20000, 24 orbits, W0 = passages 4 onward
+driver runs/mercury.py sha256 d4513acfc3a2eb98aa2e58f19f922761ae3bf7fa09660bc5c485965772f8f4e4
+driver git status/diff for runs/mercury.py empty: True
+FLOOR BLOCK (M-2S section 4.0): per-planet beta=0 Newton ladders, printed before any judged (beta != 0) rate
+FLOOR Mercury: N(h=1.0) = 2.2886903205892493e-06 drift -3.3442029984128407e-15 n_passages 23
+FLOOR Mercury: N(h=0.5) = 8.023318398371508e-07 drift -7.803140329629962e-14 n_passages 24
+FLOOR Mercury: N(h=0.25) = 2.275522843364185e-06 drift 1.162110541948462e-13 n_passages 23
+FLOOR Mercury: |N(1)| 2.2886903205892493e-06, |N(1/2)| 8.023318398371508e-07, |N(1/4)| 2.275522843364185e-06, |N(1)-N(1/2)| 1.4863584807520984e-06, |N(1/2)-N(1/4)| 1.4731910035270339e-06
+FLOOR Mercury: F = 2.2886903205892493e-06, Phi = 5*F = 1.1443451602946247e-05, rho_N = 1.0089380651887907
+SEPARABILITY Mercury: Phi 1.1443451602946247e-05 <= 0.10*sig_lit 0.010000000000000002: True
+FLOOR Mars: N(h=1.0) = -3.6364023931830393e-07 drift -2.19393002577798e-14 n_passages 24
+FLOOR Mars: N(h=0.5) = -1.8615423992201334e-07 drift -1.0297759058495394e-13 n_passages 24
+FLOOR Mars: N(h=0.25) = 3.0064093405859565e-07 drift -1.633106662938484e-13 n_passages 24
+FLOOR Mars: |N(1)| 3.6364023931830393e-07, |N(1/2)| 1.8615423992201334e-07, |N(1/4)| 3.0064093405859565e-07, |N(1)-N(1/2)| 1.7748599939629059e-07, |N(1/2)-N(1/4)| 4.86795173980609e-07
+FLOOR Mars: F = 4.86795173980609e-07, Phi = 5*F = 2.433975869903045e-06, rho_N = 0.36460098391065926
+SEPARABILITY Mars: Phi 2.433975869903045e-06 <= 0.10*sig_lit 0.005000000000000001: True
+Newton Mercury ladder supplies C1/drift_tol inputs: N(1) 2.2886903205892493e-06, sig_newt |N(1)-N(1/2)| 1.4863584807520984e-06, drift_tol 1e-08
+Mercury: n_passages 23, rate3 42.983128075619504, rate3h 42.98313955746798, rate1 14.327709853716797, rate1h 14.327715120599112
+  window rerun: W0 42.983128075619504, diff vs run_planet 0.0, W1 42.9831268629236, W2 42.98312925344176
+  rate3q 42.983139493862225
+Venus: n_passages 23, rate3 8.624966516358135, rate3h 8.624987258981621, rate1 2.8749807803996728, rate1h 2.8749674269355907
+  window rerun: W0 8.624966516358135, diff vs run_planet 0.0, W1 8.62496565308483, W2 8.624968842285144
+Earth: n_passages 23, rate3 3.838884549026912, rate3h 3.8388880671968364, rate1 1.2796333244274074, rate1h 1.2796278669282288
+  window rerun: W0 3.838884549026912, diff vs run_planet 0.0, W1 3.838884884513144, W2 3.8388836716472343
+Mars: n_passages 23, rate3 1.350940854822205, rate3h 1.3509415317233195, rate1 0.45031367047729776, rate1h 0.4503131361645718
+  window rerun: W0 1.350940854822205, diff vs run_planet 0.0, W1 1.3509408326465835, W2 1.3509408011981487
+  rate3q 1.3509407643842495
+pricing complete
+Mercury: k 14.327709358539835, sig_num 1.1481848474659273e-05, sig_win 1.21269590636075e-06, sig_tot 0.10000000066651739
+  linearity |rate3/3 - rate1| 4.951769625449742e-07 <= 0.42983128075619503: True
+  convergence (M-2S section 5) Mercury: Delta1 1.1481848474659273e-05, Delta2 6.36057535530199e-08, Phi 1.1443451602946247e-05, branch A (Delta2 <= Delta1): True, branch B (max(Delta1, Delta2) <= Phi): False, PASS via branch A: True
+Venus: k 2.874988838786045, sig_num 2.0742623485503486e-05, sig_win 2.3259270083286765e-06, sig_tot 4.800000000045382
+  linearity |rate3/3 - rate1| 8.058386372411519e-06 <= 0.08624966516358136: True
+Earth: k 1.2796281830089706, sig_num 3.5181699242770037e-06, sig_win 8.773796777994392e-07, sig_tot 0.10000000006573659
+  linearity |rate3/3 - rate1| 5.1414184367715166e-06 <= 0.03838884549026912: True
+Mars: k 0.45031361827406835, sig_num 6.769011144935888e-07, sig_win 5.3624056306489365e-08, sig_tot 0.05000000000461071
+  linearity |rate3/3 - rate1| 5.22032294059116e-08 <= 0.013509408548222052: True
+  convergence (M-2S section 5) Mars: Delta1 6.769011144935888e-07, Delta2 7.673390700624338e-07, Phi 2.433975869903045e-06, branch A (Delta2 <= Delta1): False, branch B (max(Delta1, Delta2) <= Phi): True, PASS via branch B: True
+Mercury window check: sig_win 1.21269590636075e-06 vs sig_lit 0.1, window-dominated = False
+C1: |newt rate| 2.2886903205892493e-06 <= max(5*sig_num_Mercury, 0.5) = 0.5: True
+C1 cross-check MERC form: max(5*sig_newt, 0.5) = 0.5
+drift Mercury beta=0 dt_factor=1.0: -3.3442029984128407e-15 (tol 1e-08)
+drift Mercury beta=0 dt_factor=0.5: -7.803140329629962e-14 (tol 1e-08)
+drift Mercury beta=0 dt_factor=0.25: 1.162110541948462e-13 (tol 1e-08)
+drift Mars beta=0 dt_factor=1.0: -2.19393002577798e-14 (tol 1e-08)
+drift Mars beta=0 dt_factor=0.5: -1.0297759058495394e-13 (tol 1e-08)
+drift Mars beta=0 dt_factor=0.25: -1.633106662938484e-13 (tol 1e-08)
+drift Mercury beta=3 dt: 1.0311294085543164e-14 (tol 1e-08)
+drift Mercury beta=3 dt/2: -1.0840792971017003e-13 (tol 1e-08)
+drift Mercury beta=1 dt: 6.883484840430888e-14 (tol 1e-08)
+drift Mercury beta=1 dt/2: -2.173732054872912e-14 (tol 1e-08)
+drift Mercury beta=3 dt/4: -6.465460075259497e-14 (tol 1e-08)
+drift Mercury window rerun beta=3 dt: 1.0311294085543164e-14 (tol 1e-08)
+drift Venus beta=3 dt: 9.555790622933371e-14 (tol 1e-08)
+drift Venus beta=3 dt/2: 4.374312873713369e-14 (tol 1e-08)
+drift Venus beta=1 dt: -2.083006072320075e-13 (tol 1e-08)
+drift Venus beta=1 dt/2: 2.916208501248105e-14 (tol 1e-08)
+drift Venus window rerun beta=3 dt: 9.555790622933371e-14 (tol 1e-08)
+drift Earth beta=3 dt: 1.6612442261347527e-13 (tol 1e-08)
+drift Earth beta=3 dt/2: 8.099240539118512e-14 (tol 1e-08)
+drift Earth beta=1 dt: -4.3555914883940546e-14 (tol 1e-08)
+drift Earth beta=1 dt/2: -6.065431122267755e-14 (tol 1e-08)
+drift Earth window rerun beta=3 dt: 1.6612442261347527e-13 (tol 1e-08)
+drift Mars beta=3 dt: -9.954957749338275e-14 (tol 1e-08)
+drift Mars beta=3 dt/2: -1.687954957222509e-13 (tol 1e-08)
+drift Mars beta=1 dt: -1.3712062779280734e-14 (tol 1e-08)
+drift Mars beta=1 dt/2: -2.1226273182326578e-13 (tol 1e-08)
+drift Mars beta=3 dt/4: 3.030365926451458e-14 (tol 1e-08)
+drift Mars window rerun beta=3 dt: -9.954957749338275e-14 (tol 1e-08)
+build gate: beta_Mercury-only 2.9997816765024172, diff vs 2.9998 = 1.8323497582795056e-05, tol 0.01
+joint fit: beta_hat 2.9997829368146105, sigma_beta 0.006938166632503317, chi2 0.0004792874321149629 (dof 3)
+  Mercury: pull -0.0001805738669035472, inversion 2.9997816765024172 +/- 0.00697948277453812
+  Venus: pull -0.000904679608914378, inversion 2.9982725093429465 +/- 1.669571698953853
+  Earth: pull 0.01393211141690416, inversion 3.000871699285698 +/- 0.07814770055360336
+  Mars: pull -0.01686216627440667, inversion 2.997910667623575 +/- 0.11103372844074166
+  leave-one-out without Mercury: beta 2.999888443975343 +/- 0.06385944485042136
+  leave-one-out without Venus: beta 2.9997829628993604 +/- 0.006938226542550092
+  leave-one-out without Earth: beta 2.999774286597222 +/- 0.0069656739696823565
+  leave-one-out without Mars: beta 2.99979027598505 +/- 0.006951751907561256
+VERDICT: JOINT β ESTABLISHED
+beta_hat 2.9997829368146105 sigma_beta 0.006938166632503317 chi2 0.0004792874321149629
