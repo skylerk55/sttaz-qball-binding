@@ -198,3 +198,18 @@ python phaseB2nbopt_t3dip_ckpt.py 0 7.5 0.30 100   # run #5: bounded, E_m = 563.
   missed.
 - Drivers never print verdicts; classification is done against the
   pre-registered criteria in the design files.
+
+## Papers and DOIs (index added Dec 3, 2026)
+
+The code in this repository produced the four papers published on
+Zenodo on November 4, 2026:
+
+| Paper | DOI | Code in this repo |
+|---|---|---|
+| A finite-separation binding well in a frozen sextic Q-ball model: independent-code confirmation in flat space, first full-GR evolution, and a boundary-drainage triage | [10.5281/zenodo.23940829](https://doi.org/10.5281/zenodo.23940829) | repository root (Tier 3 drivers, core modules, `records/`) |
+| Soliton Collisions in a Sextic Q-Ball Model: Pair Dynamics at Finite Separation and a Withdrawn Capture Claim | [10.5281/zenodo.23940888](https://doi.org/10.5281/zenodo.23940888) | `step8_collisions.py`, `step8_triageA_ckpt.py`, root drivers |
+| Anomalous Perihelion Precession in a Refractive-Inertia Model: A Joint Four-Planet Determination of the Coupling β | [10.5281/zenodo.23940852](https://doi.org/10.5281/zenodo.23940852) | `mercury/` |
+| Partial-Wave Scattering Phase Shifts and the Levinson Theorem for a Sextic Q-Ball: Symmetry Modes Only and a Ramsauer–Townsend Transparency Point | [10.5281/zenodo.23940866](https://doi.org/10.5281/zenodo.23940866) | `scattering/` |
+
+Companion repositories: `sttaz-nov21-notes` (the November 21, 2026
+notes) and `sttaz-einstein-house` (the Einstein-house papers).
